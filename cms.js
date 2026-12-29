@@ -39,7 +39,7 @@
  *
  * Site sur mesure de Booking A Table (contenu dans l'API Booking A Table) :
  *   <script defer src="cms.js"
- *           data-cms-api="https://resacodex-api.onrender.com"
+ *           data-cms-api="https://api.bookatable.fr"
  *           data-cms-slug="auberge-de-la-cascade"
  *           data-cms-repo="ZiToon34/Auberge"></script>
  *   Le contenu est lu dans l'API ; si elle ne repond pas, le content.json
